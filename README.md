@@ -109,7 +109,7 @@ Player stats (kills, ELO, and unlocked effect levels) are persisted in `plugins/
 ## Building from Source
 
 ```bash
-git clone https://github.com/<your-username>/EnhancedSwords.git
+git clone https://github.com/sottoscrivere/EnhancedSwords.git
 cd EnhancedSwords
 mvn clean package
 ```
