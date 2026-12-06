@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/EnhancedSwords.jpg" alt="EnhancedSwords" width="320" />
+</p>
+
 # EnhancedSwords
 
 A Spigot `1.8.8` custom sword progression plugin featuring Vault-based passive effect upgrades, Basic & VIP enchantments, an ELO PvP reward system with anti-farming protection, and fully configurable English messages and GUIs.
