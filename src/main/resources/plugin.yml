@@ -1,0 +1,13 @@
+name: EnhancedSwords
+version: '2.0'
+main: me.sottoscrivere.articsword.ArticSword
+authors: [ sottoscrivere ]
+depend: [ Vault ]
+description: Custom PvP sword progression plugin with effects, enchantments, and ELO rewards.
+commands:
+  enhancedswords:
+    aliases: [ es, sword, articsword ]
+    description: Main EnhancedSwords command.
+  fix:
+    aliases: [ fixall, fix-all ]
+    description: Repair damaged armor and tools in your inventory.

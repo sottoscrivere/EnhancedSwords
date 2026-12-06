@@ -1,0 +1,287 @@
+# ==============================================================================
+#  EnhancedSwords v2.0 - Configuration
+#  Developed by sottoscrivere
+#  Color codes use '&' (e.g. &3, &b, &7, &f, &l).
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# General Settings
+# ------------------------------------------------------------------------------
+settings:
+  # Cost ($) to repair the custom sword via the Repair GUI
+  fix-cost: 3000
+
+  # ELO & Crates settings
+  elo:
+    kill-reward-min: 6
+    kill-reward-max: 7
+    key-cost: 750
+    crates-command: "crates"
+    keys:
+      artic:
+        crate-name: "artic"
+        command: "crazycrates give v artic 1 %player%"
+      spawners:
+        crate-name: "spawners"
+        command: "crazycrates give v spawners 1 %player%"
+
+# ------------------------------------------------------------------------------
+# Upgrade Prices ($)
+# ------------------------------------------------------------------------------
+prices:
+  effects:
+    regeneration:
+      1: 1000000
+      2: 1500000
+      3: 2000000
+      4: 2500000
+    speed:
+      1: 3500000
+      2: 7000000
+    strength:
+      1: 5000000
+      2: 10000000
+    resistance:
+      1: 2500000
+      2: 5000000
+    fire_resistance:
+      1: 1000000
+    water_breathing:
+      1: 1000000
+    haste:
+      1: 2500000
+      2: 5000000
+
+  enchants:
+    sharpness:
+      1: 1
+      2: 2
+      3: 3
+      4: 4
+      5: 5
+      6: 6
+      7: 7
+      8: 8
+      9: 9
+      10: 10
+    looting:
+      1: 1
+      2: 2
+      3: 3
+      4: 4
+      5: 5
+      6: 6
+      7: 7
+      8: 8
+    fire_aspect:
+      1: 1
+      2: 2
+    smite:
+      1: 1
+      2: 2
+      3: 3
+      4: 4
+      5: 5
+    bane_of_arthropods:
+      1: 1
+      2: 2
+      3: 3
+      4: 4
+      5: 5
+
+# ------------------------------------------------------------------------------
+# Custom Sword Item Appearance
+# ------------------------------------------------------------------------------
+sword:
+  # Placeholders: %player%
+  name: "&f%player%'s &3Enhanced&bSword"
+  lore-header:
+    - "&8&m-------------------------"
+    - "&6* &9Effects Info"
+  # Placeholders: %effect%, %level%
+  lore-effect-line: " &6* &7%effect% &8| &f%level%"
+  lore-footer:
+    - "&8&m-------------------------"
+    - "&6* &7Use &b/enhancedswords&7"
+    - "&7to upgrade your sword!"
+
+# ------------------------------------------------------------------------------
+# Chat Messages
+# Placeholders: %prefix%, %player%, %victim%, %elo%, %kills%, %durability%
+# ------------------------------------------------------------------------------
+messages:
+  prefix: "&3Enhanced&bSwords &8| &7"
+  players-only: "&cThis command can only be executed by players!"
+  no-permission: "%prefix%You do not have permission!"
+  player-offline: "%prefix%&b%player% &7is currently offline!"
+  must-hold-sword: "%prefix%You must be holding your sword to use this command!"
+  must-hold-sword-repair: "%prefix%You must be holding your sword to repair it!"
+  sword-broken: "%prefix%Your sword is broken and will no longer grant effects. Repair it using &e/enhancedswords gui"
+  not-enough-money: "%prefix%You don't have enough money!"
+  not-enough-elo: "%prefix%You don't have enough ELO!"
+  max-effect-level: "%prefix%You have reached the maximum level for this effect."
+  max-enchant-level: "%prefix%You have reached the maximum level for this enchantment."
+  effect-purchased: "%prefix%You have successfully purchased this effect!"
+  key-purchased: "%prefix%You have successfully purchased the key!"
+  sword-repaired: "%prefix%Your sword has been repaired!"
+  inventory-repaired: "%prefix%Your inventory has been repaired successfully!"
+  elo-gained: "%prefix%You gained &e%elo% &7ELO for killing &b%victim%&7."
+  player-elo: "%prefix%&b%player%&7's ELO is &e%elo%"
+  invalid-effect: "%prefix%That effect does not exist!"
+  config-reloaded: "%prefix%Configuration and data reloaded successfully!"
+  usage-giveeffect: "%prefix%Usage: /enhancedswords giveeffect &8(&fplayer&8) &8(&feffect&8) &8(&flevel&8)"
+  usage-giveelo: "%prefix%Usage: /enhancedswords giveelo &8(&fplayer&8) &8(&felo&8)"
+  usage-takeelo: "%prefix%Usage: /enhancedswords takeelo &8(&fplayer&8) &8(&felo&8)"
+  help:
+    - "        &3Enhanced &8| &bSwords"
+    - "&8&m--------------------------"
+    - ""
+    - " &6* &f/enhancedswords &bGUI"
+    - " &6* &f/enhancedswords &bInfo"
+    - ""
+    - "&7 Developed by &bsottoscrivere"
+    - "&8&m--------------------------"
+  info:
+    - "      &3Enhanced &8| &bSwords"
+    - "&8&m---------------------"
+    - " &6* &7ELO &8| &f%elo%"
+    - " &6* &7Kills &8| &f%kills%"
+    - " &6* &7Uses &8| &f%durability%"
+    - "&8&m---------------------"
+
+# ------------------------------------------------------------------------------
+# GUI Titles, Buttons & Lore
+# ------------------------------------------------------------------------------
+gui:
+  filler-name: "&3Enhanced &8| &bSwords"
+  close-button: "&bClose &8| &fGUI"
+  back-button: "&bReturn &8| &fBack"
+
+  titles:
+    main: "Enhanced Swords"
+    effects: "Effects"
+    confirm: "Confirm"
+    enchant: "Enchant"
+    basic-enchants: "Basic Enchants"
+    vip-enchants: "VIP Enchants"
+    elo-shop: "ELO Shop"
+
+  confirm:
+    accept: "&aConfirm"
+    cancel: "&cCancel"
+    effect-lore:
+      - "&8&m------------------------"
+      - "&6* &bPrice &8| &f$%price%"
+      - "&6* &bLevel &8| &f%level%"
+      - "&8&m------------------------"
+    repair-lore:
+      - "&8&m-------------------------------"
+      - "&6* &bPrice &8| &f$%price%"
+      - "&8&m-------------------------------"
+
+  main-menu:
+    elo-name: "&3Swo&brd &8| &fELO"
+    elo-lore:
+      - "&7Your ELO is &e%elo%"
+      - "&8&m------------------------------"
+      - "&7Kill players to earn ELO"
+      - "&7that you can spend in the"
+      - "&7ELO Shop to buy crate keys."
+      - "&8&m------------------------------"
+    effects-name: "&3Swo&brd &8| &fEffects"
+    effects-lore:
+      - "&8&m-------------------------"
+      - "&7Buy passive effects for your"
+      - "&7sword. They activate while"
+      - "&7you are holding it."
+      - "&8&m-------------------------"
+    enchant-name: "&3Swo&brd &8| &fEnchant"
+    enchant-lore:
+      - "&8&m--------------------------"
+      - "&7Buy enchantments for your"
+      - "&7sword. They are lost on"
+      - "&7death and must be re-bought."
+      - "&8&m--------------------------"
+    crates-name: "&3Swo&brd &8| &fCrates"
+    crates-lore:
+      - "&8&m-----------------------------"
+      - "&7Open the Sword Crate for a"
+      - "&7chance to win a coupon for"
+      - "&7a maxed-out sword effect."
+      - "&8&m-----------------------------"
+    info-name: "&3Swo&brd &8| &fInfo"
+    info-lore-header:
+      - "&8&m---------------------"
+      - "&6* &9Sword Info"
+      - " &6* &7ELO &8| &f%elo%"
+      - " &6* &7Kills &8| &f%kills%"
+      - " &6* &7Uses &8| &f%durability%"
+      - "&6* &9Effects Info"
+    info-lore-footer:
+      - "&8&m---------------------"
+    repair-name: "&3Swo&brd &8| &fRepair"
+    repair-lore:
+      - "&8&m----------------------------"
+      - "&7If your sword drops to 1 use,"
+      - "&7you must purchase a repair"
+      - "&7to keep using effects and"
+      - "&7hitting players."
+      - "&8&m----------------------------"
+
+  effects-menu:
+    border: "&8&m------------------------"
+    level-line: "&6* &fLevel &b%roman% &8| &f$%price%"
+    labels:
+      regeneration: "Regeneration"
+      speed: "Speed"
+      strength: "Strength"
+      resistance: "Resistance"
+      fire_resistance: "Fire Resistance"
+      water_breathing: "Water Breathing"
+      haste: "Haste"
+    names:
+      regeneration: "&dRegeneration &8| &fEffect"
+      speed: "&bSpeed &8| &fEffect"
+      strength: "&4Strength &8| &fEffect"
+      resistance: "&7Resistance &8| &fEffect"
+      fire_resistance: "&6Fire Resistance &8| &fEffect"
+      water_breathing: "&9Water Breathing &8| &fEffect"
+      haste: "&eHaste &8| &fEffect"
+
+  enchant-menu:
+    basic-button: "&3Swo&brd&fEnchant &8| &7Basic"
+    vip-button: "&3Swo&brd&fEnchant &8| &f&lVIP"
+    max-lore: "&bMAX"
+    basic-lore:
+      - "&8&m-------------------------------"
+      - "&6* &bPrice &8| &f$%price%"
+      - " &6* &7&oAvailable for all players"
+      - "&8&m-------------------------------"
+    vip-first-lore:
+      - "&8&m-------------------------------"
+      - "&6* &bPrice &8| &f$%price%"
+      - "&6* &7&oOnly for &f&lVIP &8&oExodus"
+      - "&6* &7&oand &5&oPor&d&opouse"
+      - "&8&m-------------------------------"
+    vip-tier-lore:
+      - "&8&m-------------------------------"
+      - "&6* &bPrice &8| &f$%price%"
+      - "%tier%"
+      - "&8&m-------------------------------"
+    vip-tiers:
+      infamous: "&6* &7&oOnly for &f&lVIP &2&oInf&a&oamo&f&ous"
+      phoenix: "&6* &7&oOnly for &f&lVIP &4&oPho&c&oen&f&oix"
+      exotic: "&6* &7&oOnly for &f&lVIP &6&oEx&e&oot&f&oic"
+      artic: "&6* &7&oOnly for &f&lVIP &3&oEnhanced&b&oSwords"
+    names:
+      sharpness: "&3Sharp&bness &8| &fEnchant"
+      fire_aspect: "&3FireA&bspect &8| &fEnchant"
+      looting: "&3Loot&bing &8| &fEnchant"
+      smite: "&3Smi&bte &8| &fEnchant"
+      bane_of_arthropods: "&3BaneOfAr&bthropods &8| &fEnchant"
+
+  elo-shop:
+    key-lore:
+      - "&7Required ELO: &e%cost%"
+    artic-key-name: "&3Enhanced &8| &fKey"
+    spawners-key-name: "&7Spawners &8| &fKey"
